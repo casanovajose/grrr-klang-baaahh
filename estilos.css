@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.6;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 100vh;
+    border: 2px solid #000000;
+}
+
+section {
+    border-right: 2px solid #000000;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+section:last-child {
+    border-right: none;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #000000;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Banco de sílabas */
+.banco-silabas {
+    background-color: #ffffff;
+}
+
+.parrafo {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.silaba {
+    display: inline-block;
+    padding: 10px 15px;
+    border: 1px solid #000000;
+    cursor: pointer;
+    transition: all 0.2s;
+    background-color: #ffffff;
+}
+
+/* Variantes tipográficas */
+.pequena {
+    font-size: 14px;
+    padding: 8px 12px;
+}
+
+.mediana {
+    font-size: 18px;
+    padding: 10px 15px;
+}
+
+.grande {
+    font-size: 28px;
+    padding: 12px 20px;
+}
+
+.negrita {
+    font-weight: bold;
+}
+
+.italica {
+    font-style: italic;
+}
+
+.mono {
+    font-family: 'Courier New', monospace;
+}
+
+.silaba:hover {
+    border: 2px solid #000000;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.silaba:active {
+    transform: scale(0.95);
+}
+
+/* Poema */
+.poema {
+    background-color: #ffffff;
+}
+
+.contenido-poema {
+    font-size: 24px;
+    line-height: 1.8;
+    min-height: 300px;
+    word-wrap: break-word;
+}
+
+.instruccion {
+    color: #666666;
+    font-size: 16px;
+    font-style: italic;
+}
+
+#contenido-poema.tiene-texto .instruccion {
+    display: none;
+}
+
+.silaba-poema {
+    display: inline;
+    margin-right: 8px;
+}
+
+/* Las sílabas del poema heredan los estilos tipográficos */
+.silaba-poema.pequena {
+    font-size: 16px;
+}
+
+.silaba-poema.mediana {
+    font-size: 24px;
+}
+
+.silaba-poema.grande {
+    font-size: 36px;
+}
+
+.silaba-poema.negrita {
+    font-weight: bold;
+}
+
+.silaba-poema.italica {
+    font-style: italic;
+}
+
+.silaba-poema.mono {
+    font-family: 'Courier New', monospace;
+}
+
+/* Controles */
+.controles {
+    background-color: #ffffff;
+}
+
+.botones {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.boton {
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Courier New', monospace;
+    background-color: #ffffff;
+    color: #000000;
+    border: 2px solid #000000;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.boton:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.boton:active {
+    transform: scale(0.98);
+}
+
+.boton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.estado {
+    padding: 15px;
+    border: 1px solid #000000;
+    min-height: 60px;
+    font-size: 18px;
+    background-color: #ffffff;
+    font-family: 'Courier New', monospace;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .contenedor {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        height: auto;
+    }
+    
+    section {
+        border-right: none;
+        border-bottom: 2px solid #000000;
+    }
+    
+    section:last-child {
+        border-bottom: none;
+    }
+}
